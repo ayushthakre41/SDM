@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AyuShop — Online Shopping for Fashion, Electronics, Groceries &amp; More</title>
+  <meta name="description" content="Shop online at AyuShop for Men, Women, Children, Winter Wear, Summer Wear, Organic Groceries, Electronics, and Home Kitchen essentials with instant discounts and fast delivery." />
+  <meta name="keywords" content="AyuShop, online shopping, ecommerce India, men fashion, women fashion, children wear, winter wear, summer wear, groceries, electronics, best deals" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="AyuShop — Everything Store for Fashion, Electronics &amp; Groceries" />
+  <meta property="og:description" content="Discover curated deals across Men, Women, Children, Winter Wear, Summer Wear, Groceries &amp; Electronics at AyuShop." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AyuShop",
+    "url": "/",
+    "description": "AyuShop E-Commerce marketplace for Fashion, Winter & Summer Wear, Groceries, Electronics & Home essentials.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "/?search={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-brand-950 to-slate-900 text-white">
+      <div class="absolute inset-0 opacity-25 bg-[radial-gradient(circle_at_top_right,#6366f1,transparent_45%),radial-gradient(circle_at_bottom_left,#f97316,transparent_40%)]"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold tracking-wide text-amber-300">
+            ✨ SEASONAL MEGA SALE • UP TO 30% OFF + EXTRA PROMO CODES
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Shop Smarter Across <span class="bg-gradient-to-r from-indigo-300 via-white to-orange-300 bg-clip-text text-transparent">Every Category</span> You Love
+          </h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            From Winter Jackets &amp; Summer Linen to Fresh Groceries, Men's &amp; Women's Fashion, Kids Apparel, and Flagship Electronics—curated for speed, value, and effortless checkout.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#catalog" class="px-6 py-3 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-bold shadow-lg shadow-orange-500/25 transition">
+              Explore Products ↓
+            </a>
+            <a href="/blogs" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold transition">
+              Read Tech Blogs →
+            </a>
+          </div>
+          <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg border-t border-white/10 text-xs sm:text-sm">
+            <div><strong class="block text-white text-base">8+ Categories</strong><span class="text-slate-400">Curated Catalog</span></div>
+            <div><strong class="block text-white text-base">SHA-256</strong><span class="text-slate-400">Secure Accounts</span></div>
+            <div><strong class="block text-white text-base">Instant Deals</strong><span class="text-slate-400">Live Coupons</span></div>
+          </div>
+        </div>
+
+        <!-- Hero Active Deals Showcase -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-5 shadow-2xl">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-200">Active Promo Codes</h2>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-semibold">Live</span>
+            </div>
+            <div id="hero-discounts-list" class="space-y-3">
+              <div class="h-16 rounded-xl bg-white/5 animate-pulse"></div>
+              <div class="h-16 rounded-xl bg-white/5 animate-pulse"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Cards Strip -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-10">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-xl shadow-slate-900/5 border border-slate-200 dark:border-slate-800 p-4 sm:p-5">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Shop by Category</h2>
+          <button onclick="selectCategory('all')" class="text-xs font-semibold text-brand-600 dark:text-brand-400 hover:underline">View All</button>
+        </div>
+        <div id="categories-strip" class="flex gap-3 overflow-x-auto no-scrollbar pb-1"></div>
+      </div>
+    </section>
+
+    <!-- Main Product Catalog -->
+    <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+        <div>
+          <h2 id="catalog-heading" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">All Products</h2>
+          <p id="catalog-subheading" class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Browse top-rated items with real-time pricing and instant discounts.</p>
+        </div>
+
+        <!-- Filters & Sort Controls -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-medium cursor-pointer select-none">
+            <input id="filter-deals-only" type="checkbox" class="rounded text-brand-600 focus:ring-brand-500" />
+            <span>🔥 Deals Only</span>
+          </label>
+          <select id="filter-max-price" aria-label="Max price filter" class="px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-medium">
+            <option value="">Any Price</option>
+            <option value="1000">Under ₹1,000</option>
+            <option value="2500">Under ₹2,500</option>
+            <option value="5000">Under ₹5,000</option>
+          </select>
+          <select id="sort-products" aria-label="Sort products" class="px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-medium">
+            <option value="featured">Sort: Featured</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="discount">Biggest Discount</option>
+            <option value="rating">Top Rated</option>
+            <option value="newest">Newest Arrivals</option>
+          </select>
+          <button id="clear-filters-btn" class="hidden px-3 py-2 rounded-xl text-xs font-semibold bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400">Reset</button>
+        </div>
+      </div>
+
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+    </section>
+
+    <!-- Technical Engineering Blogs Spotlight (SEO Traffic Booster) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
+      <div class="flex items-end justify-between mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400">Engineering &amp; Insights</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">AyuShop Technical Blogs</h2>
+        </div>
+        <a href="/blogs" class="text-sm font-semibold text-brand-600 dark:text-brand-400 hover:underline">All Articles →</a>
+      </div>
+      <div id="home-blogs-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

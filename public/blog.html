@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical Article | AyuShop Blog</title>
+  <meta name="description" content="__META_DESCRIPTION__" />
+  <meta name="keywords" content="__META_KEYWORDS__" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="__OG_TITLE__" />
+  <meta property="og:description" content="__OG_DESCRIPTION__" />
+  <meta property="og:image" content="__OG_IMAGE__" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="__CANONICAL_URL__" />
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <!-- __JSON_LD__ -->
+</head>
+<body class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <nav class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mb-6 flex items-center gap-2">
+      <a href="/" class="hover:text-brand-600">Home</a>
+      <span>/</span>
+      <a href="/blogs" class="hover:text-brand-600">Tech Blogs</a>
+      <span>/</span>
+      <span id="blog-crumb-title" class="text-slate-900 dark:text-white font-semibold truncate">Article</span>
+    </nav>
+
+    <article id="blog-article-container" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+      <div class="p-8 text-center text-slate-500">Loading article...</div>
+    </article>
+
+    <section class="mt-12">
+      <h2 class="text-xl font-extrabold mb-4">More Technical Articles</h2>
+      <div id="related-blogs-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-5"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/blogs.js"></script>
+</body>
+</html>
